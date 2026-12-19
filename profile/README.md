@@ -29,7 +29,7 @@ SlotAudit publishes what online slots and the casinos that offer them say about 
 
 ## How to cite
 
-Name SlotAudit and link the page the figure comes from, for example: Matze Karajanov, "Gates of Olympus: 50,000 standard spins v 50,000 ante spins v 1,000 bonus buys", SlotAudit, 2026-12-17. https://slotaudit.com/studies/gates-of-olympus-standard-v-ante-v-bonus-buy. Each repository has a `CITATION.cff`.
+Name SlotAudit and link the page the figure comes from, for example: Matze Karajanov, "Gates of Olympus: 50,000 standard spins v 50,000 ante spins v 1,000 bonus buys", SlotAudit, 2026-12-17. https://slotaudit.com/studies/gates-of-olympus-standard-v-ante-v-bonus-buy. The whole collection: Matze Karajanov, "SlotAudit data: 8 studies, 660,000 counted slot rounds from official studio demos", SlotAudit, 2026. https://doi.org/10.5281/zenodo.25420147. Each repository has a `CITATION.cff`. Author: Matze Karajanov, ORCID https://orcid.org/0009-0004-4790-4717.
 
 ## Licence
 
