@@ -7,7 +7,7 @@ SlotAudit publishes what online slots and the casinos that offer them say about 
 | Kind | What it is | What it is not |
 |---|---|---|
 | **Stated by the studio** | The RTP, its versions, max win, volatility and bonus buy price a studio publishes for its own slot, read on the studio's page with the date | The studio's own claim, not a measurement |
-| **Counted by SlotAudit** | Every paid round of a count in the studio's official demo, 50,000 per spin mode and 1,000 per bonus buy; the returns with 95% ranges | One sample in demo credits, not proof of a game's true return, not a statement about any casino |
+| **Counted by SlotAudit** | Every paid round of a count in the studio's official demo, at least 50,000 per spin mode and 1,000 per bonus buy; the returns with 95% ranges | One sample in demo credits, not proof of a game's true return, not a statement about any casino |
 | **Stated by the casino** | The RTP a licensed casino prints on its own public game page, read without an account, with the date and the page | Not a measurement of what a casino's game pays |
 
 ## Repositories
@@ -25,11 +25,12 @@ SlotAudit publishes what online slots and the casinos that offer them say about 
 - Studies, with charts and plain answers: https://slotaudit.com/studies
 - What casinos state, and what changed between readings: https://slotaudit.com/casinos/monitor
 - Every file, with its licence and the once-an-hour fetching rule: https://slotaudit.com/data
+- Query the data in your browser: https://data.slotaudit.com (read-only; filter the tables or write SQL)
 - How everything is counted and read: https://slotaudit.com/methodology
 
 ## How to cite
 
-Name SlotAudit and link the page the figure comes from, for example: Matze Karajanov, "Gates of Olympus: 50,000 standard spins v 50,000 ante spins v 1,000 bonus buys", SlotAudit, 2026-12-17. https://slotaudit.com/studies/gates-of-olympus-standard-v-ante-v-bonus-buy. The whole collection: Matze Karajanov, "SlotAudit data: 8 studies, 660,000 counted slot rounds from official studio demos", SlotAudit, 2026. https://doi.org/10.5281/zenodo.25420147. Each repository has a `CITATION.cff`. Author: Matze Karajanov, ORCID https://orcid.org/0009-0004-4790-4717.
+Name SlotAudit and link the page the figure comes from, for example: Matze Karajanov, "Gates of Olympus: 50,000 standard spins v 50,000 ante spins v 1,000 bonus buys", SlotAudit, 2026-12-17. https://slotaudit.com/studies/gates-of-olympus-standard-v-ante-v-bonus-buy. The whole collection: Matze Karajanov, *SlotAudit data*, SlotAudit, 2026. https://doi.org/10.5281/zenodo.25420147 (every version). Each repository has a `CITATION.cff`. Author: Matze Karajanov, ORCID https://orcid.org/0009-0004-4790-4717.
 
 ## Licence
 
