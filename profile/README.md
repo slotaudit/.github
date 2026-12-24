@@ -7,7 +7,7 @@ SlotAudit publishes what online slots and the casinos that offer them say about 
 | Kind | What it is | What it is not |
 |---|---|---|
 | **Stated by the studio** | The RTP, its versions, max win, volatility and bonus buy price a studio publishes for its own slot, read on the studio's page with the date | The studio's own claim, not a measurement |
-| **Counted by SlotAudit** | Every paid round of a count in the studio's official demo, at least 50,000 per spin mode and 1,000 per bonus buy; the returns with 95% ranges | One sample in demo credits, not proof of a game's true return, not a statement about any casino |
+| **Counted by SlotAudit** | Every counted round of a study in the studio's official demo, at least 50,000 per spin mode and 1,000 per bonus buy; the returns with 95% ranges | One sample in demo credits, not proof of a game's true return, not a statement about any casino |
 | **Stated by the casino** | The RTP a licensed casino prints on its own public game page, read without an account, with the date and the page | Not a measurement of what a casino's game pays |
 
 ## Repositories
