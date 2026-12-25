@@ -1,6 +1,6 @@
 # SlotAudit
 
-[SlotAudit](https://slotaudit.com) counts slot rounds in the studios' free demos and publishes every counted round as open data: 23 studies, 1,878,000 rounds. It also publishes what studios and licensed casinos state about their return to player (RTP), each figure with its source and date. The site is https://slotaudit.com, run by Matze Karajanov; this organisation holds its open data and the tools to read it. Casinos and studios never pay SlotAudit for a number, a verdict or a place.
+[SlotAudit](https://slotaudit.com) counts slot rounds in the studios' free demos and publishes every counted round as open data: 24 studies, 1,980,000 rounds. It also publishes what studios and licensed casinos state about their return to player (RTP), each figure with its source and date. The site is https://slotaudit.com, run by Matze Karajanov; this organisation holds its open data and the tools to read it. Casinos and studios never pay SlotAudit for a number, a verdict or a place.
 
 ## Three kinds of figure, never mixed
 
