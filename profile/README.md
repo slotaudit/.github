@@ -19,6 +19,7 @@
 | [slotaudit-mcp](https://github.com/slotaudit/slotaudit-mcp) | A read-only MCP server that answers from the open data, always with the source page and date |
 | [slotauditr](https://github.com/slotaudit/slotauditr) | An R package to load the rounds and replay them as sessions |
 | [open-rtp-spec](https://github.com/slotaudit/open-rtp-spec) | A draft format in which a casino could publish the RTP version it runs per game (no operator publishes it today) |
+| [chat-command](https://github.com/slotaudit/chat-command) | The `!rtp` command for Kick, Twitch and YouTube chats: the line to paste per bot |
 
 ## On slotaudit.com
 
