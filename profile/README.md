@@ -1,6 +1,6 @@
 # SlotAudit
 
-[SlotAudit](https://slotaudit.com) counts slot rounds in the studios' free demos and publishes every counted round as open data: 32 studies, 2,439,000 rounds. I am Matze Karajanov, I run it, and no casino or studio pays for a number. The site with the charts and the answers is https://slotaudit.com. This is where the files are.
+[SlotAudit](https://slotaudit.com) counts slot rounds in the studios' free demos and publishes every counted round as open data: 34 studies, 2,540,000 rounds. I am Matze Karajanov, I run it, and no casino or studio pays for a number. The site with the charts and the answers is https://slotaudit.com. This is where the files are.
 
 ## What do players say, and what did I count?
 
