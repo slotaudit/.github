@@ -1,6 +1,6 @@
 # SlotAudit
 
-[SlotAudit](https://slotaudit.com) counts slot rounds in the studios' free demos and publishes every counted round as open data: 36 studies, 2,642,000 rounds. I am Matze Karajanov, I run it, and no casino or studio pays for a number. The site with the charts and the answers is https://slotaudit.com. This is where the files are.
+[SlotAudit](https://slotaudit.com) counts slot rounds in the studios' free demos and publishes every counted round as open data: 40 studies, 2,842,000 rounds. I am Matze Karajanov, I run it, and no casino or studio pays for a number. The site with the charts and the answers is https://slotaudit.com. This is where the files are.
 
 ## What do players say, and what did I count?
 
@@ -10,10 +10,10 @@ Gates of Olympus states 96.50%, and over all 50,000 spins I counted 96.61%. Yet 
 
 | You have heard | I counted | On slotaudit.com |
 |---|---|---|
-| "It has to be due." | After ten dead spins or more in a row the next spin paid something 17.3 times in 100. Any other spin on the same slots: 17.3. | [How a slot draws its spins](https://slotaudit.com/guides/how-does-a-slot-rng-work) |
+| "It has to be due." | After ten dead spins or more in a row the next spin paid something 16.8 times in 100. Any other spin on the same slots: 16.7. Luck alone gives a gap like that. | [How a slot draws its spins](https://slotaudit.com/guides/how-does-a-slot-rng-work) |
 | "Two scatters. So close." | One scatter short came 88,096 times, the bonus 8,579 times. It came no sooner after a near miss. | [Two scatters and no bonus](https://slotaudit.com/guides/why-do-you-keep-getting-two-scatters) |
-| "At least I won something." | 53 of every 100 payouts were smaller than the spin that brought them. | [Losses that look like wins](https://slotaudit.com/data/losses-disguised-as-wins) |
-| "The bonus is free money." | I put a bonus of 100 on my counted spins, at 1 a spin. At 35 times wagering 10 in 100 were cleared, at 10 times 22. In all the others the money was gone first. | [The chance of clearing a bonus](https://slotaudit.com/guides/chance-of-clearing-a-casino-bonus) |
+| "At least I won something." | 51 of every 100 payouts were smaller than the spin that brought them. | [Losses that look like wins](https://slotaudit.com/data/losses-disguised-as-wins) |
+| "The bonus is free money." | I put a bonus of 100 on my counted spins, at 1 a spin. At 35 times wagering 10 in 100 were cleared, at 10 times 23. In all the others the money was gone first. | [The chance of clearing a bonus](https://slotaudit.com/guides/chance-of-clearing-a-casino-bonus) |
 | "It is the same slot everywhere." | One casino states 96.21% for Book of Dead, another 84%. That is what they print themselves, not a count of mine. | [Book of Dead, casino by casino](https://slotaudit.com/games/book-of-dead) |
 
 ## Why does one person count slots?
